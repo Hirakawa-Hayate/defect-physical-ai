@@ -1,0 +1,23 @@
+# PyTorch（CPU環境）
+torch
+torchvision
+torchaudio
+
+# 産業用異常検知ライブラリ
+anomalib
+
+# 画像処理
+opencv-python
+pillow
+matplotlib
+
+# データ解析
+numpy
+pandas
+scikit-learn
+tqdm
+
+# FastAPI関連
+fastapi
+uvicorn
+pydantic
